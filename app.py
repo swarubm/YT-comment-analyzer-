@@ -9,7 +9,7 @@ from nltk.corpus import stopwords
 # ---------------------------------------------------------
 # 🔑 ENTER YOUR API KEY HERE
 # ---------------------------------------------------------
-API_KEY = "YOUR_API_KEY_HERE"   # <--- Replace with your actual API key
+API_KEY = "AIzaSyCF_hl3HZUS28kWSok9QZQaLak0k8pTaJ4"   # <--- Replace with your actual API key
 
 # Create YouTube API object
 youtube = build('youtube', 'v3', developerKey=API_KEY)
@@ -102,3 +102,4 @@ if st.button("Analyze Comments"):
 
             for word, count in top_words:
                 st.write(f"**{word}** : {count}")
+
